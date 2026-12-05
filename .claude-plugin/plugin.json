@@ -1,7 +1,7 @@
 {
   "name": "method-skills",
   "displayName": "Method Skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A small set of working-discipline skills for research, code review and implementation",
   "author": {
     "name": "Agung Smaraputra",
