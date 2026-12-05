@@ -1,0 +1,20 @@
+{
+  "name": "method-skills",
+  "displayName": "Method Skills",
+  "version": "1.0.0",
+  "description": "A small set of working-discipline skills for research, code review and implementation",
+  "author": {
+    "name": "Agung Smaraputra",
+    "url": "https://github.com/Smaraputra"
+  },
+  "homepage": "https://github.com/Smaraputra/method-skills",
+  "repository": "https://github.com/Smaraputra/method-skills",
+  "license": "MIT",
+  "keywords": [
+    "methodology",
+    "code-review",
+    "research",
+    "implementation",
+    "discipline"
+  ]
+}
